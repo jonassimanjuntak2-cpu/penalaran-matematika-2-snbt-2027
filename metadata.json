@@ -1,0 +1,6 @@
+{
+  "name": "Penalaran Matematika Gacor Mister Jonas 2",
+  "description": "Aplikasi latihan dan try out CBT SNBT 2027 dengan 20 soal Penalaran Matematika, stimulus visual lengkap, pembahasan formal & kilat, narator audio multibahasa, dan sistem skor IRT 2PL (200–800).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
